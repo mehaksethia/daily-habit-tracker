@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="page">
+    <!-- LEFT PANEL: MOTIVATION -->
+    <aside class="side-panel left">
+        <h2>🌱 Motivation</h2>
+        <div class="motivation-list">
+            <p><span>✨</span> Small habits create big results.</p>
+            <p><span>🔥</span> Consistency beats motivation.</p>
+            <p><span>🚀</span> Progress over perfection.</p>
+            <p><span>🎯</span> One day at a time.</p>
+        </div>
+    </aside>
+
+    <!-- MAIN TRACKER -->
+    <main class="container">
+        <h1>🌈 Habit Tracker</h1>
+        <p class="tagline">Build discipline • Stay consistent • Keep streaks alive 🔥</p>
+        
+        <div class="add-box">
+            <input type="text" id="habitInput" placeholder="Enter a new habit..." autocomplete="off">
+            <button id="addBtn" onclick="addHabit()">Add</button>
+        </div>
+
+        <div id="habitList">
+            <!-- Dynamic habits will appear here -->
+        </div>
+    </main>
+
+    <!-- RIGHT PANEL: STATS -->
+    <aside class="side-panel right">
+        <h2>📊 Stats</h2>
+        <div class="stats-container">
+            <div class="stat-item">
+                <p>🔥 Longest Streak</p>
+                <h3 id="longestStreak">0</h3>
+            </div>
+            <div class="stat-item">
+                <p>📅 Total Habits</p>
+                <h3 id="totalHabits">0</h3>
+            </div>
+            <div class="stat-item">
+                <p>🏆 Completed Today</p>
+                <h3 id="completedToday">0</h3>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
